@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#050505">
+    <meta name="description" content="Arc — multidisciplinary designer and digital product studio.">
+    <title>Arc ©'26</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="main.js" defer></script>
+  </head>
+  <body>
+    <div class="tv-shell">
+      <main class="screen" id="screen">
+        <div class="crt" aria-hidden="true">
+          <canvas class="scanlines"></canvas>
+          <div class="grain"></div>
+          <div class="crt-roll"></div>
+        </div>
+
+        <header class="site-header">
+          <a class="home-link nav-link" href="#home" aria-current="page">Home</a>
+          <span class="visit-counter" id="visit-counter">00:00:00</span>
+          <a class="brand" href="#home" aria-label="Arc home">
+            <picture>
+              <source media="(max-width: 700px)" srcset="assets/brand/arc-bands.svg">
+              <img src="assets/brand/arc-logo.svg" alt="Arc" width="115" height="30">
+            </picture>
+            <img class="brand-rule" src="assets/brand/logo-rule.svg" alt="" width="115" height="2">
+            <span class="brand-meta"><span>Year</span><span>2026</span></span>
+          </a>
+          <nav class="main-nav" aria-label="Main navigation">
+            <a class="nav-link" href="#profile">Profile</a>
+            <a class="nav-link" href="#news-watch">News Watch</a>
+            <a href="mailto:hello@arcmarumo.com">Contact</a>
+          </nav>
+        </header>
+
+        <section class="view view-home is-active" id="home" aria-label="Projects">
+          <div class="carousel" id="carousel" aria-roledescription="carousel" tabindex="0">
+            <div class="project-track" id="project-track"></div>
+            <p class="sr-only" id="carousel-help">Use left and right arrow keys or drag to browse projects. Press Enter to open the selected project.</p>
+            <span class="drag-hint" id="drag-hint">[Scroll/Drag]</span>
+          </div>
+          <div class="project-caption" aria-live="polite">
+            <span class="caption-name" id="caption-name"></span>
+            <p class="caption-description" id="caption-description"></p>
+            <p class="caption-discipline" id="caption-discipline"></p>
+          </div>
+          <p class="cursor-caption" id="cursor-caption" aria-hidden="true"></p>
+          <div class="case-overlay" id="case-overlay" hidden>
+            <button class="case-close" id="case-close" type="button" aria-label="Close project">[Close]</button>
+            <img id="case-image" alt="">
+            <div class="case-copy">
+              <p class="eyebrow" id="case-year"></p>
+              <h2 id="case-title"></h2>
+              <p id="case-description"></p>
+              <a id="case-link" target="_blank" rel="noreferrer">[View case study ↗]</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="view view-profile" id="profile" aria-label="Profile" hidden>
+          <div class="profile-meta">
+            <span>[Talent]</span><span>[Year]</span>
+            <span>Arc</span><span>2026</span>
+            <span class="meta-spacer"></span>
+            <span>[Services]</span>
+            <span>Web Design<br>Development</span>
+          </div>
+          <div class="profile-copy">
+            <h1>A multi-disciplinary designer and Awwwards Juror with over 7 years of experience crafting digital products for agencies, studios and startups.</h1>
+            <p>Building digital experiences with ambitious teams — from early-stage startups to established brands. Design, direction and development, shaped around the people who use them.</p>
+            <a href="mailto:hello@arcmarumo.com">[Get in touch ↗]</a>
+          </div>
+          <figure class="profile-visual">
+            <img src="assets/projects/scza-cover.webp" alt="SCZA website presented on a laptop">
+            <figcaption>[Focus]</figcaption>
+          </figure>
+          <div class="profile-credits">
+            <div><h2>[Engagements]</h2><p>Spotify · Peugeot · Mini · Honda · Standard Bank · Woolworths</p></div>
+            <div><h2>[Achievements]</h2><p>Awwwards Jury · CSSDA Website of the Day · CSSDA Best UI · Best UX · Best Innovation</p></div>
+            <div><h2>[History]</h2><p>Parallel Studio 2024–Present · Refresh 2023–2024 · MakeReign 2020–2023</p></div>
+          </div>
+        </section>
+
+        <section class="view view-news" id="news-watch" aria-label="News Watch" hidden>
+          <div class="news-orbit" aria-hidden="true">
+            <div class="orbit-ring orbit-ring-one"></div>
+            <div class="orbit-ring orbit-ring-two"></div>
+            <div class="orbit-ring orbit-ring-three"></div>
+            <h1>News<br>Watch</h1>
+            <img class="orbit-card orbit-card-one" src="assets/projects/remyshoots-cover.webp" alt="">
+            <img class="orbit-card orbit-card-two" src="assets/projects/scza-cover.webp" alt="">
+            <img class="orbit-card orbit-card-three" src="assets/projects/rumor-cover.webp" alt="">
+            <img class="orbit-card orbit-card-four" src="assets/projects/makereign-academy-cover.webp" alt="">
+            <img class="orbit-card orbit-card-five" src="assets/projects/depthfirst-cover.webp" alt="">
+          </div>
+          <div class="news-ticker" aria-label="Selected news">
+            <div class="ticker-track" id="ticker-track"></div>
+          </div>
+        </section>
+
+        <footer class="site-footer">
+          <span id="sast-clock">00:00 SAST</span>
+          <button class="bw-toggle" id="bw-toggle" type="button" role="switch" aria-checked="false">B&amp;W <span>[OFF]</span></button>
+          <span class="source-label">Source: PC</span>
+          <a href="mailto:hello@arcmarumo.com">Email</a>
+        </footer>
+      </main>
+      <div class="tv-glass" aria-hidden="true"></div>
+    </div>
+  </body>
+</html>
